@@ -14,3 +14,4 @@ public class MoveValidator {
     private static final int[][] KNIGHT = {{-2,-1},{-2,1},{-1,-2},{-1,2},{1,-2},{1,2},{2,-1},{2,1}};
     private static final int[][] KING = {{-1,-1},{-1,0},{-1,1},{0,-1},{0,1},{1,-1},{1,0},{1,1}};
     private static final int[][] BISHOP = {{-1,-1},{-1,1},{1,-1},{1,1}};
+    private static final int[][] ROOK = {{-1,0},{1,0},{0,-1},{0,1}};
