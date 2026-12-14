@@ -184,3 +184,4 @@ public class MoveValidator {
                 case BISHOP -> new Bishop(moving.getColor());
                 case KNIGHT -> new Knight(moving.getColor());
                 default -> moving;
+            };
