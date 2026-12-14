@@ -7,3 +7,5 @@ import ru.chess.model.PieceType;
 public abstract class Piece {
     private final Color color;
     private final PieceType type;
+
+    protected Piece(Color color, PieceType type) {
