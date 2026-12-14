@@ -3,3 +3,4 @@ package ru.chess.model;
 import ru.chess.pieces.*;
 
 public class Board {
+    private final Piece[][] cells = new Piece[8][8];
