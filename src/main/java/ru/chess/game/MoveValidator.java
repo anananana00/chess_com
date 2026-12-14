@@ -52,3 +52,4 @@ public class MoveValidator {
                 slideMoves(board, from, piece, moves, BISHOP);
                 slideMoves(board, from, piece, moves, ROOK);
             }
+        }
