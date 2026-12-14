@@ -82,3 +82,5 @@ public class MoveValidator {
                 out.add(new Move(from, to, type));
         } else out.add(new Move(from, to));
     }
+
+    private void leapMoves(Board b, Position from, Piece p, List<Move> out, int[][] offsets) {
