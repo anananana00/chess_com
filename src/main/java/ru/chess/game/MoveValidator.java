@@ -55,3 +55,5 @@ public class MoveValidator {
         }
         return moves;
     }
+
+    private void pawnMoves(Board b, Position from, Piece p, List<Move> out, Position ep) {
