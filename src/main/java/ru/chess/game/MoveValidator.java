@@ -95,3 +95,4 @@ public class MoveValidator {
 
     private void slideMoves(Board b, Position from, Piece p, List<Move> out, int[][] directions) {
         for (int[] d : directions) {
+            int r = from.row() + d[0], c = from.col() + d[1];
