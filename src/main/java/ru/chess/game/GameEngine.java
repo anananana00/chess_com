@@ -9,3 +9,4 @@ import java.util.List;
 public class GameEngine {
     private Board board = new Board();
     private final MoveValidator validator = new MoveValidator();
+    private Color turn = Color.WHITE;
