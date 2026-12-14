@@ -31,3 +31,4 @@ public class Board {
                 new Knight(Color.BLACK), new Rook(Color.BLACK)};
         Piece[] white = {new Rook(Color.WHITE), new Knight(Color.WHITE),
                 new Bishop(Color.WHITE), new Queen(Color.WHITE),
+                new King(Color.WHITE), new Bishop(Color.WHITE),
