@@ -26,3 +26,4 @@ public class MoveValidator {
 
         List<Move> candidates = pseudoMoves(board, from, piece, enPassantTarget);
         if (piece.getType() == PieceType.KING) {
+            addCastling(board, from, piece, candidates, whiteKingMoved, blackKingMoved,
