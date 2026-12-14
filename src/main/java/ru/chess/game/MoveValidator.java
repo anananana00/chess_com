@@ -62,3 +62,4 @@ public class MoveValidator {
         if (inside(next, col) && b.getPiece(new Position(next, col)) == null) {
             addPawnMove(from, new Position(next, col), p, out);
             int start = p.getColor() == Color.WHITE ? 6 : 1;
+            int twice = from.row() + 2 * dir;
