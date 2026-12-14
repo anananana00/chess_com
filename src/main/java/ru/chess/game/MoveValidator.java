@@ -106,3 +106,4 @@ public class MoveValidator {
                 }
                 r += d[0]; c += d[1];
             }
+        }
