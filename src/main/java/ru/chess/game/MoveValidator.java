@@ -128,3 +128,5 @@ public class MoveValidator {
                 && !isSquareAttacked(b,new Position(row,3),enemy) && !isSquareAttacked(b,new Position(row,2),enemy))
             out.add(new Move(from,new Position(row,2)));
     }
+
+    public boolean isInCheck(Board board, Color color) {
