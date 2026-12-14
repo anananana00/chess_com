@@ -5,3 +5,4 @@ public enum Color {
 
     public Color opposite() {
         return this == WHITE ? BLACK : WHITE;
+    }
