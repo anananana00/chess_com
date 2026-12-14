@@ -122,3 +122,4 @@ public class MoveValidator {
                 && !isSquareAttacked(b,new Position(row,5),enemy) && !isSquareAttacked(b,new Position(row,6),enemy))
             out.add(new Move(from,new Position(row,6)));
         if (!leftMoved && b.getPiece(new Position(row,0)) instanceof Rook
+                && b.getPiece(new Position(row,0)).getColor() == king.getColor()
