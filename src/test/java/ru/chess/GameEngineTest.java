@@ -16,3 +16,5 @@ class GameEngineTest {
             if (game.getBoard().getPiece(new Position(r,c)) != null) count++;
         assertEquals(32, count);
     }
+
+    @Test
