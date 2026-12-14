@@ -54,3 +54,4 @@ public class MoveValidator {
             }
         }
         return moves;
+    }
