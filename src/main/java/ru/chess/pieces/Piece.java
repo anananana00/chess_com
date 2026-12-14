@@ -22,3 +22,4 @@ public abstract class Piece {
             case KING -> new King(color);
             case QUEEN -> new Queen(color);
             case ROOK -> new Rook(color);
+            case BISHOP -> new Bishop(color);
