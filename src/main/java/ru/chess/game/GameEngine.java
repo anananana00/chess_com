@@ -76,3 +76,4 @@ public class GameEngine {
 
     public void newGame() {
         board = new Board();
+        turn = Color.WHITE;
