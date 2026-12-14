@@ -47,3 +47,4 @@ public class Board {
                     return new Position(r, c);
             }
         throw new IllegalStateException("На доске отсутствует король " + color);
+    }
