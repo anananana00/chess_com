@@ -62,3 +62,4 @@ public class ChessBoardPanel extends JPanel {
                 availableMoves = game.getLegalMoves(position);
             } else {
                 selected = null;
+                availableMoves = List.of();
