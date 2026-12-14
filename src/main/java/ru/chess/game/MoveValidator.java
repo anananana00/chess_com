@@ -174,3 +174,4 @@ public class MoveValidator {
             int rookFrom = move.to().col() == 6 ? 7 : 0;
             int rookTo = move.to().col() == 6 ? 5 : 3;
             Piece rook = board.getPiece(new Position(move.from().row(),rookFrom));
+            board.setPiece(new Position(move.from().row(),rookFrom),null);
