@@ -24,3 +24,4 @@ public class ChessWindow extends JFrame {
         add(boardPanel, BorderLayout.CENTER);
 
         JButton newGame = new JButton("Новая игра");
+        newGame.addActionListener(e -> {
