@@ -10,3 +10,4 @@ public class Board {
     private Board(boolean empty) { }
 
     public Piece getPiece(Position p) { return cells[p.row()][p.col()]; }
+    public void setPiece(Position p, Piece piece) { cells[p.row()][p.col()] = piece; }
