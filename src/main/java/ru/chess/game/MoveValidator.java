@@ -148,3 +148,5 @@ public class MoveValidator {
         }
         return false;
     }
+
+    private List<Move> pseudoMovesForAttack(Board b, Position from, Piece p) {
