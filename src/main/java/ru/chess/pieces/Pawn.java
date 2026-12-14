@@ -7,3 +7,4 @@ public final class Pawn extends Piece {
     public Pawn(Color color) { super(color, PieceType.PAWN); }
 
     @Override
+    public String getSymbol() {
