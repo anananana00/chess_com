@@ -117,3 +117,4 @@ public class MoveValidator {
         boolean leftMoved = white ? wqr : bqr, rightMoved = white ? wkr : bkr;
         Color enemy = king.getColor().opposite();
         if (!rightMoved && b.getPiece(new Position(row,7)) instanceof Rook
+                && b.getPiece(new Position(row,7)).getColor() == king.getColor()
