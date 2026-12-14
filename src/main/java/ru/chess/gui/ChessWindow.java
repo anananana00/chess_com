@@ -16,3 +16,4 @@ public class ChessWindow extends JFrame {
 
     public ChessWindow() {
         super("Шахматы — Java OOP");
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
