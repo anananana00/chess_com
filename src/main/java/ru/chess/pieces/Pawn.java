@@ -8,3 +8,4 @@ public final class Pawn extends Piece {
 
     @Override
     public String getSymbol() {
+        return getColor() == Color.WHITE ? "♙" : "♟";
