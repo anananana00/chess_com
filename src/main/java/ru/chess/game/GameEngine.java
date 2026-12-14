@@ -22,3 +22,4 @@ public class GameEngine {
 
     public List<Move> getLegalMoves(Position from) {
         return validator.legalMoves(board, from, turn, whiteKingMoved, blackKingMoved,
+                whiteQueenRookMoved, whiteKingRookMoved, blackQueenRookMoved, blackKingRookMoved,
