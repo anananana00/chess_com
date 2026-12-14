@@ -45,3 +45,4 @@ public class GameEngine {
             enPassantTarget = new Position((move.to().row()+move.from().row())/2, move.from().col());
         validator.applyBasic(board, move, oldEp);
         turn = turn.opposite();
+        updateStatus();
