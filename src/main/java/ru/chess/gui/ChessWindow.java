@@ -39,3 +39,5 @@ public class ChessWindow extends JFrame {
         setLocationRelativeTo(null);
         refreshStatus();
     }
+
+    private void refreshStatus() {
