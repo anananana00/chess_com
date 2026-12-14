@@ -32,3 +32,4 @@ public class ChessWindow extends JFrame {
         });
         JPanel bottom = new JPanel();
         bottom.add(newGame);
+        add(bottom, BorderLayout.SOUTH);
