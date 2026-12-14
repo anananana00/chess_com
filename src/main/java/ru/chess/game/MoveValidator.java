@@ -51,3 +51,4 @@ public class MoveValidator {
             case QUEEN -> {
                 slideMoves(board, from, piece, moves, BISHOP);
                 slideMoves(board, from, piece, moves, ROOK);
+            }
