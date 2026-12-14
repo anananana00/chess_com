@@ -80,3 +80,4 @@ public class GameEngine {
         status = GameStatus.ACTIVE;
         whiteKingMoved=blackKingMoved=whiteQueenRookMoved=whiteKingRookMoved=false;
         blackQueenRookMoved=blackKingRookMoved=false;
+        enPassantTarget=null;
