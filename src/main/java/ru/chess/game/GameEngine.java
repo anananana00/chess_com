@@ -35,3 +35,4 @@ public class GameEngine {
         if (moving.getType() == PieceType.KING) {
             if (turn == Color.WHITE) whiteKingMoved = true; else blackKingMoved = true;
         }
+        if (moving.getType() == PieceType.ROOK) markRookMoved(move.from(), turn);
