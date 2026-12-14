@@ -98,3 +98,4 @@ public class MoveValidator {
             int r = from.row() + d[0], c = from.col() + d[1];
             while (inside(r,c)) {
                 Position to = new Position(r,c);
+                Piece target = b.getPiece(to);
