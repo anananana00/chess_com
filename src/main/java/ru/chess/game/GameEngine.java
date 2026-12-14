@@ -14,3 +14,5 @@ public class GameEngine {
     private boolean whiteKingMoved, blackKingMoved;
     private boolean whiteQueenRookMoved, whiteKingRookMoved, blackQueenRookMoved, blackKingRookMoved;
     private Position enPassantTarget;
+
+    public Board getBoard() { return board; }
