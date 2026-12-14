@@ -24,3 +24,4 @@ public class ChessBoardPanel extends JPanel {
         this.game = game;
         this.onStateChanged = onStateChanged;
         setLayout(new GridLayout(8,8));
+        setBorder(BorderFactory.createEmptyBorder(8,8,8,8));
