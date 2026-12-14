@@ -29,3 +29,4 @@ public class ChessBoardPanel extends JPanel {
             final int row=r, col=c;
             JButton button = new JButton();
             button.setFocusable(false);
+            button.setMargin(new Insets(0,0,0,0));
