@@ -7,3 +7,4 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ * Проверяет правила перемещения. После генерации псевдолегальных ходов
