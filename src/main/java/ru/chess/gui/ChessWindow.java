@@ -15,3 +15,4 @@ public class ChessWindow extends JFrame {
     private final ChessBoardPanel boardPanel = new ChessBoardPanel(game, this::refreshStatus);
 
     public ChessWindow() {
+        super("Шахматы — Java OOP");
