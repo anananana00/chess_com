@@ -150,3 +150,4 @@ public class MoveValidator {
     }
 
     private List<Move> pseudoMovesForAttack(Board b, Position from, Piece p) {
+        List<Move> result = new ArrayList<>();
