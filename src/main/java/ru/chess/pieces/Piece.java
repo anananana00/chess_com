@@ -18,3 +18,4 @@ public abstract class Piece {
     public abstract String getSymbol();
 
     public Piece copy() {
+        return switch (type) {
