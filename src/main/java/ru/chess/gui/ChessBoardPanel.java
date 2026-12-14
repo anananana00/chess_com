@@ -39,3 +39,4 @@ public class ChessBoardPanel extends JPanel {
     }
 
     private void handleClick(Position position) {
+        Piece clicked = game.getBoard().getPiece(position);
