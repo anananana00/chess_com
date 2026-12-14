@@ -54,3 +54,4 @@ public class ChessBoardPanel extends JPanel {
                     chosen = new Move(chosen.from(), chosen.to(), type);
                 }
                 game.makeMove(chosen);
+                selected = null;
