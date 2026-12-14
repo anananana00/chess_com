@@ -187,3 +187,4 @@ public class MoveValidator {
             };
         }
         board.setPiece(move.to(), moving);
+    }
