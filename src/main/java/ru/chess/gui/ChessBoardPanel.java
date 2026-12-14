@@ -104,3 +104,4 @@ public class ChessBoardPanel extends JPanel {
                 base = new Color(237, 180, 123);
             button.setBackground(base);
             button.setOpaque(true);
+            button.setBorderPainted(false);
