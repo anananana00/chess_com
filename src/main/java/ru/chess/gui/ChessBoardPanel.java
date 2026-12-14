@@ -69,3 +69,4 @@ public class ChessBoardPanel extends JPanel {
     }
 
     private PieceType choosePromotion() {
+        String[] options = {"Ферзь", "Ладья", "Слон", "Конь"};
