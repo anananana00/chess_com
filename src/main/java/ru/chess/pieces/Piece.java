@@ -6,3 +6,4 @@ import ru.chess.model.PieceType;
 /** Общая абстракция фигуры. Конкретные фигуры задают свой тип и символ. */
 public abstract class Piece {
     private final Color color;
+    private final PieceType type;
