@@ -9,3 +9,4 @@ public abstract class Piece {
     private final PieceType type;
 
     protected Piece(Color color, PieceType type) {
+        this.color = color;
