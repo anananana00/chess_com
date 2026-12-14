@@ -86,3 +86,4 @@ public class MoveValidator {
     private void leapMoves(Board b, Position from, Piece p, List<Move> out, int[][] offsets) {
         for (int[] d : offsets) {
             int r = from.row() + d[0], c = from.col() + d[1];
+            if (!inside(r,c)) continue;
