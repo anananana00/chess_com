@@ -8,3 +8,4 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class MoveValidatorTest {
     @Test
+    void pawnHasOneAndTwoSquareOpeningMoves() {
