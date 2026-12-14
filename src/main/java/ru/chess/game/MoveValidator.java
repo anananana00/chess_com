@@ -74,3 +74,4 @@ public class MoveValidator {
             if (target != null && target.getColor() != p.getColor()) addPawnMove(from, to, p, out);
             else if (ep != null && ep.equals(to)) out.add(new Move(from, to));
         }
+    }
