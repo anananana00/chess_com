@@ -11,3 +11,4 @@ import java.awt.Font;
 /** Главное окно. Отвечает за компоновку и связь панели с игровым движком. */
 public class ChessWindow extends JFrame {
     private final GameEngine game = new GameEngine();
+    private final JLabel statusLabel = new JLabel("Ход белых", SwingConstants.CENTER);
