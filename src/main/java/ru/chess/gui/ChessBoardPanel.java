@@ -22,3 +22,4 @@ public class ChessBoardPanel extends JPanel {
 
     public ChessBoardPanel(GameEngine game, Runnable onStateChanged) {
         this.game = game;
+        this.onStateChanged = onStateChanged;
