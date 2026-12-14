@@ -93,3 +93,4 @@ public class ChessBoardPanel extends JPanel {
     }
 
     private void refresh() {
+        Board board = game.getBoard();
