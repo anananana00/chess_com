@@ -5,3 +5,4 @@ import ru.chess.gui.ChessWindow;
 import javax.swing.SwingUtilities;
 
 /** Точка входа: здесь только запуск графического приложения. */
+public final class Main {
