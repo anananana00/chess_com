@@ -45,3 +45,4 @@ public class Board {
                 Piece p = cells[r][c];
                 if (p != null && p.getColor() == color && p.getType() == PieceType.KING)
                     return new Position(r, c);
+            }
