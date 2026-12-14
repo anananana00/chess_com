@@ -12,3 +12,4 @@ class GameEngineTest {
         GameEngine game = new GameEngine();
         assertEquals(Color.WHITE, game.getTurn());
         int count = 0;
+        for (int r=0;r<8;r++) for (int c=0;c<8;c++)
