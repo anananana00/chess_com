@@ -57,3 +57,4 @@ public class ChessBoardPanel extends JPanel {
                 selected = null;
                 availableMoves = List.of();
                 onStateChanged.run();
+            } else if (clicked != null && clicked.getColor() == game.getTurn()) {
