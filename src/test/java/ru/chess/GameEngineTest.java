@@ -9,3 +9,4 @@ import static org.junit.jupiter.api.Assertions.*;
 class GameEngineTest {
     @Test
     void startsWithWhiteToMoveAndThirtyTwoPieces() {
+        GameEngine game = new GameEngine();
