@@ -45,3 +45,4 @@ public class MoveValidator {
         switch (piece.getType()) {
             case PAWN -> pawnMoves(board, from, piece, moves, enPassantTarget);
             case KNIGHT -> leapMoves(board, from, piece, moves, KNIGHT);
+            case KING -> leapMoves(board, from, piece, moves, KING);
