@@ -10,3 +10,4 @@ public final class Knight extends Piece {
     public String getSymbol() {
         return getColor() == Color.WHITE ? "♘" : "♞";
     }
+}
