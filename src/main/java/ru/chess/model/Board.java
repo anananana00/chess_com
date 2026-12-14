@@ -18,3 +18,4 @@ public class Board {
             for (int c = 0; c < 8; c++)
                 copy.cells[r][c] = cells[r][c] == null ? null : cells[r][c].copy();
         return copy;
+    }
