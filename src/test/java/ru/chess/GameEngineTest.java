@@ -21,3 +21,4 @@ class GameEngineTest {
     void acceptsLegalPawnMoveAndChangesTurn() {
         GameEngine game = new GameEngine();
         assertTrue(game.makeMove(new Move(new Position(6,4), new Position(4,4))));
+        assertEquals(Color.BLACK, game.getTurn());
