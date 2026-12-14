@@ -9,3 +9,4 @@ public final class Knight extends Piece {
     @Override
     public String getSymbol() {
         return getColor() == Color.WHITE ? "♘" : "♞";
+    }
