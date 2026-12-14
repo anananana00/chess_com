@@ -21,3 +21,4 @@ public class ChessBoardPanel extends JPanel {
     private final JButton[][] squares = new JButton[8][8];
 
     public ChessBoardPanel(GameEngine game, Runnable onStateChanged) {
+        this.game = game;
