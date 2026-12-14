@@ -29,3 +29,4 @@ public class ChessWindow extends JFrame {
             boardPanel.clearSelection();
             boardPanel.repaint();
             refreshStatus();
+        });
