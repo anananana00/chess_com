@@ -42,3 +42,4 @@ public class ChessBoardPanel extends JPanel {
         Piece clicked = game.getBoard().getPiece(position);
         if (selected == null) {
             if (clicked != null && clicked.getColor() == game.getTurn()) {
+                selected = position;
