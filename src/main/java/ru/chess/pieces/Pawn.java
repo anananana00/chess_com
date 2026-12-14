@@ -10,3 +10,4 @@ public final class Pawn extends Piece {
     public String getSymbol() {
         return getColor() == Color.WHITE ? "♙" : "♟";
     }
+}
