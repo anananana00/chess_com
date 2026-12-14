@@ -12,3 +12,5 @@ public abstract class Piece {
         this.color = color;
         this.type = type;
     }
+
+    public Color getColor() { return color; }
