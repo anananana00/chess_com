@@ -24,3 +24,4 @@ public class Board {
         for (int c = 0; c < 8; c++) {
             cells[1][c] = new Pawn(Color.BLACK);
             cells[6][c] = new Pawn(Color.WHITE);
+        }
