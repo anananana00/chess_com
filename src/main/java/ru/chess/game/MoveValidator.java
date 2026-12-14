@@ -126,3 +126,4 @@ public class MoveValidator {
                 && b.getPiece(new Position(row,1)) == null && b.getPiece(new Position(row,2)) == null
                 && b.getPiece(new Position(row,3)) == null
                 && !isSquareAttacked(b,new Position(row,3),enemy) && !isSquareAttacked(b,new Position(row,2),enemy))
+            out.add(new Move(from,new Position(row,2)));
