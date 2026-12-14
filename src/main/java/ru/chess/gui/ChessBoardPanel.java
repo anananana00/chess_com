@@ -10,3 +10,6 @@ import java.awt.Font;
 import java.awt.GridLayout;
 import java.awt.Insets;
 import java.util.List;
+
+
+/** Рисует доску и переводит клики пользователя в команды игровому движку. */
