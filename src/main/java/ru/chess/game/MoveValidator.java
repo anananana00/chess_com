@@ -70,3 +70,4 @@ public class MoveValidator {
             int nc = col + dc;
             if (!inside(next, nc)) continue;
             Position to = new Position(next, nc);
+            Piece target = b.getPiece(to);
