@@ -186,3 +186,4 @@ public class MoveValidator {
                 default -> moving;
             };
         }
+        board.setPiece(move.to(), moving);
