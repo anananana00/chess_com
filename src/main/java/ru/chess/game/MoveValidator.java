@@ -57,3 +57,4 @@ public class MoveValidator {
     }
 
     private void pawnMoves(Board b, Position from, Piece p, List<Move> out, Position ep) {
+        int dir = p.getColor().pawnDirection();
