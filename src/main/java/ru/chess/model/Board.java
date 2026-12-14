@@ -16,3 +16,4 @@ public class Board {
         Board copy = new Board(true);
         for (int r = 0; r < 8; r++)
             for (int c = 0; c < 8; c++)
+                copy.cells[r][c] = cells[r][c] == null ? null : cells[r][c].copy();
