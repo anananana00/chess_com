@@ -31,3 +31,4 @@ public class ChessWindow extends JFrame {
             refreshStatus();
         });
         JPanel bottom = new JPanel();
+        bottom.add(newGame);
