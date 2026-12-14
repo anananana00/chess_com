@@ -18,3 +18,4 @@ class GameEngineTest {
     }
 
     @Test
+    void acceptsLegalPawnMoveAndChangesTurn() {
