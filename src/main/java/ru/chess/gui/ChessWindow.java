@@ -12,3 +12,4 @@ import java.awt.Font;
 public class ChessWindow extends JFrame {
     private final GameEngine game = new GameEngine();
     private final JLabel statusLabel = new JLabel("Ход белых", SwingConstants.CENTER);
+    private final ChessBoardPanel boardPanel = new ChessBoardPanel(game, this::refreshStatus);
