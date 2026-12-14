@@ -27,3 +27,4 @@ public class ChessWindow extends JFrame {
         newGame.addActionListener(e -> {
             game.newGame();
             boardPanel.clearSelection();
+            boardPanel.repaint();
