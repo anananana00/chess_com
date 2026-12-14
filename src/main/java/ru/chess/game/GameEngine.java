@@ -71,3 +71,4 @@ public class GameEngine {
         if (!hasMove) {
             if (check) status = turn == Color.WHITE ? GameStatus.BLACK_WON : GameStatus.WHITE_WON;
             else status = GameStatus.DRAW;
+        } else status = check ? GameStatus.CHECK : GameStatus.ACTIVE;
