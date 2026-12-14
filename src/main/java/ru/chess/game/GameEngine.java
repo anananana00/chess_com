@@ -43,3 +43,4 @@ public class GameEngine {
         enPassantTarget = null;
         if (moving.getType() == PieceType.PAWN && Math.abs(move.to().row()-move.from().row()) == 2)
             enPassantTarget = new Position((move.to().row()+move.from().row())/2, move.from().col());
+        validator.applyBasic(board, move, oldEp);
