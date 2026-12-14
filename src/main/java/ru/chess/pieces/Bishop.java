@@ -10,3 +10,4 @@ public final class Bishop extends Piece {
     public String getSymbol() {
         return getColor() == Color.WHITE ? "♗" : "♝";
     }
+}
