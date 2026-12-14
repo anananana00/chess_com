@@ -185,3 +185,4 @@ public class MoveValidator {
                 case KNIGHT -> new Knight(moving.getColor());
                 default -> moving;
             };
+        }
