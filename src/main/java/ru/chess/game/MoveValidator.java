@@ -146,3 +146,4 @@ public class MoveValidator {
                 if (attacks.stream().anyMatch(m -> m.to().equals(square))) return true;
             }
         }
+        return false;
