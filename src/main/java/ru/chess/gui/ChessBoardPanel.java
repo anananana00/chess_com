@@ -52,3 +52,4 @@ public class ChessBoardPanel extends JPanel {
                     PieceType type = choosePromotion();
                     if (type == null) { refresh(); return; }
                     chosen = new Move(chosen.from(), chosen.to(), type);
+                }
