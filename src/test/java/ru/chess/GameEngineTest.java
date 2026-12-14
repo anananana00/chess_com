@@ -11,3 +11,4 @@ class GameEngineTest {
     void startsWithWhiteToMoveAndThirtyTwoPieces() {
         GameEngine game = new GameEngine();
         assertEquals(Color.WHITE, game.getTurn());
+        int count = 0;
