@@ -34,3 +34,4 @@ public class ChessBoardPanel extends JPanel {
             button.addActionListener(e -> handleClick(new Position(row,col)));
             squares[r][c]=button;
             add(button);
+        }
