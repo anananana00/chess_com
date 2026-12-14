@@ -74,3 +74,4 @@ public class ChessBoardPanel extends JPanel {
                 "Превращение пешки", JOptionPane.DEFAULT_OPTION, JOptionPane.QUESTION_MESSAGE,
                 null, options, options[0]);
         return switch (answer) {
+            case 0 -> PieceType.QUEEN;
