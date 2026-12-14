@@ -43,3 +43,4 @@ public class ChessWindow extends JFrame {
     private void refreshStatus() {
         String text = switch (game.getStatus()) {
             case ACTIVE -> game.getTurn() == Color.WHITE ? "Ход белых" : "Ход чёрных";
+            case CHECK -> (game.getTurn() == Color.WHITE ? "Белые" : "Чёрные") + " — шах!";
