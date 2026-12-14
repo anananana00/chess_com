@@ -32,3 +32,4 @@ public class MoveValidator {
 
         List<Move> legal = new ArrayList<>();
         for (Move move : candidates) {
+            Board simulated = board.copy();
