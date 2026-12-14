@@ -48,3 +48,5 @@ public class GameEngine {
         updateStatus();
         return true;
     }
+
+    private void markRookMoved(Position p, Color color) {
