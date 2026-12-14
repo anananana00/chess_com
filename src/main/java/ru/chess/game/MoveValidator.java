@@ -92,3 +92,5 @@ public class MoveValidator {
                 out.add(new Move(from, new Position(r,c)));
         }
     }
+
+    private void slideMoves(Board b, Position from, Piece p, List<Move> out, int[][] directions) {
