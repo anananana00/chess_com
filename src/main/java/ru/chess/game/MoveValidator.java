@@ -37,3 +37,4 @@ public class MoveValidator {
             if (!isInCheck(simulated, turn)) legal.add(move);
         }
         return legal;
+    }
