@@ -63,3 +63,4 @@ public class ChessBoardPanel extends JPanel {
             } else {
                 selected = null;
                 availableMoves = List.of();
+            }
