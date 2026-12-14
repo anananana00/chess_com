@@ -21,3 +21,4 @@ public class MoveValidator {
                                  boolean whiteQueenRookMoved, boolean whiteKingRookMoved,
                                  boolean blackQueenRookMoved, boolean blackKingRookMoved,
                                  Position enPassantTarget) {
+        Piece piece = board.getPiece(from);
