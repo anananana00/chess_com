@@ -67,3 +67,4 @@ public class MoveValidator {
                 out.add(new Move(from, new Position(twice, col)));
         }
         for (int dc : new int[]{-1, 1}) {
+            int nc = col + dc;
