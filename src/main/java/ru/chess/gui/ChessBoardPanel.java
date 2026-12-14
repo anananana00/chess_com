@@ -28,3 +28,4 @@ public class ChessBoardPanel extends JPanel {
         for (int r=0;r<8;r++) for (int c=0;c<8;c++) {
             final int row=r, col=c;
             JButton button = new JButton();
+            button.setFocusable(false);
