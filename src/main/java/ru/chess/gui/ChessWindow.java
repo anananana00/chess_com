@@ -4,3 +4,4 @@ import ru.chess.game.GameEngine;
 import ru.chess.model.*;
 
 import javax.swing.*;
+import java.awt.BorderLayout;
