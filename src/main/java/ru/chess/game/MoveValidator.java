@@ -89,3 +89,4 @@ public class MoveValidator {
             if (!inside(r,c)) continue;
             Piece target = b.getPiece(new Position(r,c));
             if (target == null || target.getColor() != p.getColor())
+                out.add(new Move(from, new Position(r,c)));
