@@ -46,3 +46,4 @@ public class ChessBoardPanel extends JPanel {
                 availableMoves = game.getLegalMoves(position);
             }
         } else {
+            Move chosen = availableMoves.stream().filter(m -> m.to().equals(position)).findFirst().orElse(null);
