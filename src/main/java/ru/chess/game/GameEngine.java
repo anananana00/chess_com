@@ -69,3 +69,4 @@ public class GameEngine {
             if (p != null && p.getColor()==turn && !getLegalMoves(new Position(r,c)).isEmpty()) hasMove=true;
         }
         if (!hasMove) {
+            if (check) status = turn == Color.WHITE ? GameStatus.BLACK_WON : GameStatus.WHITE_WON;
