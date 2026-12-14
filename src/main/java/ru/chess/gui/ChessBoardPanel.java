@@ -36,3 +36,4 @@ public class ChessBoardPanel extends JPanel {
             add(button);
         }
         refresh();
+    }
