@@ -30,3 +30,4 @@ public class ChessBoardPanel extends JPanel {
             JButton button = new JButton();
             button.setFocusable(false);
             button.setMargin(new Insets(0,0,0,0));
+            button.setFont(new Font("DejaVu Sans", Font.PLAIN, 42));
