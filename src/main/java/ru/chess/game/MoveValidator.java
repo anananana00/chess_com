@@ -87,3 +87,4 @@ public class MoveValidator {
         for (int[] d : offsets) {
             int r = from.row() + d[0], c = from.col() + d[1];
             if (!inside(r,c)) continue;
+            Piece target = b.getPiece(new Position(r,c));
