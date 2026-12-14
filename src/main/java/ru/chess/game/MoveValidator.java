@@ -23,3 +23,5 @@ public class MoveValidator {
                                  Position enPassantTarget) {
         Piece piece = board.getPiece(from);
         if (piece == null || piece.getColor() != turn) return List.of();
+
+        List<Move> candidates = pseudoMoves(board, from, piece, enPassantTarget);
