@@ -41,3 +41,4 @@ public class ChessWindow extends JFrame {
     }
 
     private void refreshStatus() {
+        String text = switch (game.getStatus()) {
