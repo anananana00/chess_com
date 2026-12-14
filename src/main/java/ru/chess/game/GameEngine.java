@@ -21,3 +21,4 @@ public class GameEngine {
     public Position getEnPassantTarget() { return enPassantTarget; }
 
     public List<Move> getLegalMoves(Position from) {
+        return validator.legalMoves(board, from, turn, whiteKingMoved, blackKingMoved,
