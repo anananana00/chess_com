@@ -111,3 +111,4 @@ public class MoveValidator {
 
     private void addCastling(Board b, Position from, Piece king, List<Move> out,
                              boolean wkm, boolean bkm, boolean wqr, boolean wkr, boolean bqr, boolean bkr) {
+        boolean white = king.getColor() == Color.WHITE;
