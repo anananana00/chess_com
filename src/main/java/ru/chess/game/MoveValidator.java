@@ -38,3 +38,5 @@ public class MoveValidator {
         }
         return legal;
     }
+
+    public List<Move> pseudoMoves(Board board, Position from, Piece piece, Position enPassantTarget) {
