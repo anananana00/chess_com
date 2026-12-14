@@ -35,3 +35,4 @@ public class MoveValidator {
             Board simulated = board.copy();
             applyBasic(simulated, move, enPassantTarget);
             if (!isInCheck(simulated, turn)) legal.add(move);
+        }
