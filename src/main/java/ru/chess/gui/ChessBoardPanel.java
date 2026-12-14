@@ -14,3 +14,4 @@ import java.util.List;
 
 /** Рисует доску и переводит клики пользователя в команды игровому движку. */
 public class ChessBoardPanel extends JPanel {
+    private final GameEngine game;
