@@ -29,3 +29,5 @@ public class MoveValidator {
             addCastling(board, from, piece, candidates, whiteKingMoved, blackKingMoved,
                     whiteQueenRookMoved, whiteKingRookMoved, blackQueenRookMoved, blackKingRookMoved);
         }
+
+        List<Move> legal = new ArrayList<>();
