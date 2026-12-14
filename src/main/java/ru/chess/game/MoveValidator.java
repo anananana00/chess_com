@@ -11,3 +11,4 @@ import java.util.List;
  * каждый ход проверяется симуляцией: собственный король не должен остаться под шахом.
  */
 public class MoveValidator {
+    private static final int[][] KNIGHT = {{-2,-1},{-2,1},{-1,-2},{-1,2},{1,-2},{1,2},{2,-1},{2,1}};
