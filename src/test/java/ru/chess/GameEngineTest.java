@@ -24,3 +24,4 @@ class GameEngineTest {
         assertEquals(Color.BLACK, game.getTurn());
         assertNull(game.getBoard().getPiece(new Position(6,4)));
         assertNotNull(game.getBoard().getPiece(new Position(4,4)));
+    }
