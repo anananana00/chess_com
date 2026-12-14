@@ -21,3 +21,4 @@ public abstract class Piece {
         return switch (type) {
             case KING -> new King(color);
             case QUEEN -> new Queen(color);
+            case ROOK -> new Rook(color);
