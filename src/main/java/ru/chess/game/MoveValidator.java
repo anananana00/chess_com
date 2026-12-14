@@ -124,3 +124,4 @@ public class MoveValidator {
         if (!leftMoved && b.getPiece(new Position(row,0)) instanceof Rook
                 && b.getPiece(new Position(row,0)).getColor() == king.getColor()
                 && b.getPiece(new Position(row,1)) == null && b.getPiece(new Position(row,2)) == null
+                && b.getPiece(new Position(row,3)) == null
