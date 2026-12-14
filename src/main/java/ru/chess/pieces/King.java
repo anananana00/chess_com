@@ -2,3 +2,5 @@ package ru.chess.pieces;
 
 import ru.chess.model.Color;
 import ru.chess.model.PieceType;
+
+public final class King extends Piece {
