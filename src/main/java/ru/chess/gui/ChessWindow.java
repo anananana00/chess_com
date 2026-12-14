@@ -35,3 +35,4 @@ public class ChessWindow extends JFrame {
         add(bottom, BorderLayout.SOUTH);
 
         setMinimumSize(new Dimension(560, 640));
+        setSize(680, 760);
