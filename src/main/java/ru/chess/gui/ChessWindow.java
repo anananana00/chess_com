@@ -18,3 +18,4 @@ public class ChessWindow extends JFrame {
         super("Шахматы — Java OOP");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout(8,8));
+        statusLabel.setFont(new Font("SansSerif", Font.BOLD, 18));
