@@ -102,3 +102,4 @@ public class ChessBoardPanel extends JPanel {
             if (selected != null && selected.row()==r && selected.col()==c) base = new Color(246,246,105);
             else if (hasAvailableMove(r, c))
                 base = new Color(237, 180, 123);
+            button.setBackground(base);
