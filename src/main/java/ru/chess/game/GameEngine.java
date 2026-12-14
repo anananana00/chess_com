@@ -19,3 +19,5 @@ public class GameEngine {
     public Color getTurn() { return turn; }
     public GameStatus getStatus() { return status; }
     public Position getEnPassantTarget() { return enPassantTarget; }
+
+    public List<Move> getLegalMoves(Position from) {
