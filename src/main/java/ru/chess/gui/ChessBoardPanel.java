@@ -35,3 +35,4 @@ public class ChessBoardPanel extends JPanel {
             squares[r][c]=button;
             add(button);
         }
+        refresh();
