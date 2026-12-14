@@ -44,3 +44,4 @@ public class Board {
             for (int c = 0; c < 8; c++) {
                 Piece p = cells[r][c];
                 if (p != null && p.getColor() == color && p.getType() == PieceType.KING)
+                    return new Position(r, c);
