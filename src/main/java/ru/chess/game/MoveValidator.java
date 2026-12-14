@@ -79,3 +79,4 @@ public class MoveValidator {
     private void addPawnMove(Position from, Position to, Piece p, List<Move> out) {
         if (to.row() == 0 || to.row() == 7) {
             for (PieceType type : new PieceType[]{PieceType.QUEEN, PieceType.ROOK, PieceType.BISHOP, PieceType.KNIGHT})
+                out.add(new Move(from, to, type));
