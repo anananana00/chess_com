@@ -78,3 +78,4 @@ public class GameEngine {
         board = new Board();
         turn = Color.WHITE;
         status = GameStatus.ACTIVE;
+        whiteKingMoved=blackKingMoved=whiteQueenRookMoved=whiteKingRookMoved=false;
