@@ -10,3 +10,4 @@ public final class Queen extends Piece {
     public String getSymbol() {
         return getColor() == Color.WHITE ? "♕" : "♛";
     }
+}
