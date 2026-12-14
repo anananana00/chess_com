@@ -100,3 +100,4 @@ public class MoveValidator {
                 Position to = new Position(r,c);
                 Piece target = b.getPiece(to);
                 if (target == null) out.add(new Move(from,to));
+                else {
