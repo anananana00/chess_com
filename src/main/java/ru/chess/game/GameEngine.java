@@ -11,3 +11,4 @@ public class GameEngine {
     private final MoveValidator validator = new MoveValidator();
     private Color turn = Color.WHITE;
     private GameStatus status = GameStatus.ACTIVE;
+    private boolean whiteKingMoved, blackKingMoved;
