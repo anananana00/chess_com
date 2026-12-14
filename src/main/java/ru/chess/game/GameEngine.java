@@ -29,3 +29,4 @@ public class GameEngine {
     public boolean makeMove(Move move) {
         if (status == GameStatus.WHITE_WON || status == GameStatus.BLACK_WON || status == GameStatus.DRAW)
             return false;
+        if (!getLegalMoves(move.from()).contains(move)) return false;
