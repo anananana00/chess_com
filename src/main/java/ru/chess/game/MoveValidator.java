@@ -173,3 +173,4 @@ public class MoveValidator {
         if (moving.getType() == PieceType.KING && Math.abs(move.to().col()-move.from().col()) == 2) {
             int rookFrom = move.to().col() == 6 ? 7 : 0;
             int rookTo = move.to().col() == 6 ? 5 : 3;
+            Piece rook = board.getPiece(new Position(move.from().row(),rookFrom));
