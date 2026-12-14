@@ -88,3 +88,4 @@ public class ChessBoardPanel extends JPanel {
     }
 
     private boolean hasAvailableMove(int row, int col) {
+        Position target = new Position(row, col);
