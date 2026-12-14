@@ -10,3 +10,4 @@ public enum Color {
     /** Направление движения пешки по строкам массива доски. */
     public int pawnDirection() {
         return this == WHITE ? -1 : 1;
+    }
