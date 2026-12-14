@@ -6,3 +6,5 @@ public class Board {
     private final Piece[][] cells = new Piece[8][8];
 
     public Board() { setupInitialPosition(); }
+
+    private Board(boolean empty) { }
