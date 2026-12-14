@@ -7,3 +7,4 @@ public final class Bishop extends Piece {
     public Bishop(Color color) { super(color, PieceType.BISHOP); }
 
     @Override
+    public String getSymbol() {
