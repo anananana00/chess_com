@@ -64,3 +64,4 @@ public class GameEngine {
     private void updateStatus() {
         boolean check = validator.isInCheck(board, turn);
         boolean hasMove = false;
+        for (int r=0;r<8 && !hasMove;r++) for (int c=0;c<8 && !hasMove;c++) {
