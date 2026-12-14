@@ -99,3 +99,4 @@ public class ChessBoardPanel extends JPanel {
             Piece piece = board.getPiece(new Position(r,c));
             button.setText(piece == null ? "" : piece.getSymbol());
             Color base = (r+c)%2==0 ? new Color(238,238,210) : new Color(115, 86, 60);
+            if (selected != null && selected.row()==r && selected.col()==c) base = new Color(246,246,105);
