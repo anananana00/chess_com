@@ -16,3 +16,5 @@ public abstract class Piece {
     public Color getColor() { return color; }
     public PieceType getType() { return type; }
     public abstract String getSymbol();
+
+    public Piece copy() {
