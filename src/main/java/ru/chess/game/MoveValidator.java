@@ -139,3 +139,4 @@ public class MoveValidator {
             Piece p = board.getPiece(from);
             if (p == null || p.getColor() != byColor) continue;
             if (p.getType() == PieceType.PAWN) {
+                int rr = r + p.getColor().pawnDirection(), dc = Math.abs(c-square.col());
