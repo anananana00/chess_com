@@ -36,3 +36,4 @@ public class ChessWindow extends JFrame {
 
         setMinimumSize(new Dimension(560, 640));
         setSize(680, 760);
+        setLocationRelativeTo(null);
