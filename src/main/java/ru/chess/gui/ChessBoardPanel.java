@@ -75,3 +75,4 @@ public class ChessBoardPanel extends JPanel {
                 null, options, options[0]);
         return switch (answer) {
             case 0 -> PieceType.QUEEN;
+            case 1 -> PieceType.ROOK;
