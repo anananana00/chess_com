@@ -25,3 +25,4 @@ public class Board {
             cells[1][c] = new Pawn(Color.BLACK);
             cells[6][c] = new Pawn(Color.WHITE);
         }
+        Piece[] back = {new Rook(Color.BLACK), new Knight(Color.BLACK),
