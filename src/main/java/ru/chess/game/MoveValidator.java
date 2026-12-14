@@ -80,3 +80,4 @@ public class MoveValidator {
         if (to.row() == 0 || to.row() == 7) {
             for (PieceType type : new PieceType[]{PieceType.QUEEN, PieceType.ROOK, PieceType.BISHOP, PieceType.KNIGHT})
                 out.add(new Move(from, to, type));
+        } else out.add(new Move(from, to));
