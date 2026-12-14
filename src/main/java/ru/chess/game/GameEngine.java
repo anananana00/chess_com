@@ -55,3 +55,5 @@ public class GameEngine {
         if (color == Color.BLACK && p.row()==0 && p.col()==0) blackQueenRookMoved=true;
         if (color == Color.BLACK && p.row()==0 && p.col()==7) blackKingRookMoved=true;
     }
+
+    private void markCapturedRook(Color color, boolean kingSide) {
