@@ -40,3 +40,4 @@ public class Board {
     }
 
     public Position findKing(Color color) {
+        for (int r = 0; r < 8; r++)
