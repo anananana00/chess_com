@@ -130,3 +130,4 @@ public class MoveValidator {
     }
 
     public boolean isInCheck(Board board, Color color) {
+        return isSquareAttacked(board, board.findKing(color), color.opposite());
