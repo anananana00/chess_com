@@ -48,3 +48,4 @@ public class ChessBoardPanel extends JPanel {
         } else {
             Move chosen = availableMoves.stream().filter(m -> m.to().equals(position)).findFirst().orElse(null);
             if (chosen != null) {
+                if (chosen.promotion() != null) {
