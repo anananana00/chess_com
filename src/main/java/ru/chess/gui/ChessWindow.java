@@ -26,3 +26,4 @@ public class ChessWindow extends JFrame {
         JButton newGame = new JButton("Новая игра");
         newGame.addActionListener(e -> {
             game.newGame();
+            boardPanel.clearSelection();
