@@ -159,3 +159,4 @@ public class MoveValidator {
             slideMoves(b,from,p,result,BISHOP); slideMoves(b,from,p,result,ROOK);
         }
         return result;
+    }
