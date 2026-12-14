@@ -18,3 +18,4 @@ public class GameEngine {
     public Board getBoard() { return board; }
     public Color getTurn() { return turn; }
     public GameStatus getStatus() { return status; }
+    public Position getEnPassantTarget() { return enPassantTarget; }
