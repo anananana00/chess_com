@@ -169,3 +169,4 @@ public class MoveValidator {
         if (moving.getType() == PieceType.PAWN && enPassantTarget != null
                 && move.to().equals(enPassantTarget) && captured == null) {
             board.setPiece(new Position(move.to().row() - moving.getColor().pawnDirection(), move.to().col()), null);
+        }
