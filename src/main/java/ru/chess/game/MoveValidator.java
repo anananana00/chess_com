@@ -17,3 +17,4 @@ public class MoveValidator {
     private static final int[][] ROOK = {{-1,0},{1,0},{0,-1},{0,1}};
 
     public List<Move> legalMoves(Board board, Position from, Color turn,
+                                 boolean whiteKingMoved, boolean blackKingMoved,
