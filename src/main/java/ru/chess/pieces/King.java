@@ -5,3 +5,5 @@ import ru.chess.model.PieceType;
 
 public final class King extends Piece {
     public King(Color color) { super(color, PieceType.KING); }
+
+    @Override
