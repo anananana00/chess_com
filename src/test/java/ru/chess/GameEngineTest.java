@@ -27,3 +27,4 @@ class GameEngineTest {
     }
 
     @Test
+    void rejectsMoveOfOpponentsPiece() {
