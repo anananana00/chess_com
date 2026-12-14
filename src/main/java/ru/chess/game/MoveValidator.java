@@ -43,3 +43,4 @@ public class MoveValidator {
         List<Move> moves = new ArrayList<>();
         int r = from.row(), c = from.col();
         switch (piece.getType()) {
+            case PAWN -> pawnMoves(board, from, piece, moves, enPassantTarget);
