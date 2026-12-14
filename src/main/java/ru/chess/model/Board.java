@@ -28,3 +28,4 @@ public class Board {
         Piece[] back = {new Rook(Color.BLACK), new Knight(Color.BLACK),
                 new Bishop(Color.BLACK), new Queen(Color.BLACK),
                 new King(Color.BLACK), new Bishop(Color.BLACK),
+                new Knight(Color.BLACK), new Rook(Color.BLACK)};
