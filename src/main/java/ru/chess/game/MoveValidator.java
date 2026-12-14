@@ -115,3 +115,4 @@ public class MoveValidator {
         int row = white ? 7 : 0;
         if (from.row() != row || from.col() != 4 || (white ? wkm : bkm) || isInCheck(b, king.getColor())) return;
         boolean leftMoved = white ? wqr : bqr, rightMoved = white ? wkr : bkr;
+        Color enemy = king.getColor().opposite();
