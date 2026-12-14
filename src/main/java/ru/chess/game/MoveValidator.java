@@ -108,3 +108,5 @@ public class MoveValidator {
             }
         }
     }
+
+    private void addCastling(Board b, Position from, Piece king, List<Move> out,
