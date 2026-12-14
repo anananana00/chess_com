@@ -10,3 +10,4 @@ class MoveValidatorTest {
     @Test
     void pawnHasOneAndTwoSquareOpeningMoves() {
         GameEngine game = new GameEngine();
+        assertEquals(2, game.getLegalMoves(new Position(6,4)).size());
