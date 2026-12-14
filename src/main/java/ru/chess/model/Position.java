@@ -7,3 +7,4 @@ public record Position(int row, int col) {
             throw new IllegalArgumentException("Координаты должны быть в диапазоне 0..7");
         }
     }
+}
