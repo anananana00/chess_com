@@ -46,3 +46,4 @@ public class MoveValidator {
             case PAWN -> pawnMoves(board, from, piece, moves, enPassantTarget);
             case KNIGHT -> leapMoves(board, from, piece, moves, KNIGHT);
             case KING -> leapMoves(board, from, piece, moves, KING);
+            case BISHOP -> slideMoves(board, from, piece, moves, BISHOP);
