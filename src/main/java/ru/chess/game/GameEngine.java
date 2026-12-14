@@ -68,3 +68,4 @@ public class GameEngine {
             Piece p = board.getPiece(new Position(r,c));
             if (p != null && p.getColor()==turn && !getLegalMoves(new Position(r,c)).isEmpty()) hasMove=true;
         }
+        if (!hasMove) {
