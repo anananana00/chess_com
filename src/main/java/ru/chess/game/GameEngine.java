@@ -60,3 +60,5 @@ public class GameEngine {
         if (color == Color.WHITE) { if (kingSide) whiteKingRookMoved=true; else whiteQueenRookMoved=true; }
         else { if (kingSide) blackKingRookMoved=true; else blackQueenRookMoved=true; }
     }
+
+    private void updateStatus() {
