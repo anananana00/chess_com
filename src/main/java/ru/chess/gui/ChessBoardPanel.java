@@ -33,3 +33,4 @@ public class ChessBoardPanel extends JPanel {
             button.setFont(new Font("DejaVu Sans", Font.PLAIN, 42));
             button.addActionListener(e -> handleClick(new Position(row,col)));
             squares[r][c]=button;
+            add(button);
