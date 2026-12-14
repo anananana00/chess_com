@@ -188,3 +188,5 @@ public class MoveValidator {
         }
         board.setPiece(move.to(), moving);
     }
+
+    private boolean inside(int r,int c) { return r>=0 && r<8 && c>=0 && c<8; }
