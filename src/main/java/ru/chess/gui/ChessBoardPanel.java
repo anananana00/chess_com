@@ -5,3 +5,4 @@ import ru.chess.model.*;
 import ru.chess.pieces.Piece;
 
 import javax.swing.*;
+import java.awt.Color;
