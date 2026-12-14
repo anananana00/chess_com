@@ -11,3 +11,4 @@ public enum Color {
     public int pawnDirection() {
         return this == WHITE ? -1 : 1;
     }
+}
