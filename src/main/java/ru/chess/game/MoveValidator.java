@@ -20,3 +20,4 @@ public class MoveValidator {
                                  boolean whiteKingMoved, boolean blackKingMoved,
                                  boolean whiteQueenRookMoved, boolean whiteKingRookMoved,
                                  boolean blackQueenRookMoved, boolean blackKingRookMoved,
+                                 Position enPassantTarget) {
