@@ -69,3 +69,4 @@ public class MoveValidator {
         for (int dc : new int[]{-1, 1}) {
             int nc = col + dc;
             if (!inside(next, nc)) continue;
+            Position to = new Position(next, nc);
