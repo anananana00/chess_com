@@ -91,3 +91,4 @@ public class MoveValidator {
             if (target == null || target.getColor() != p.getColor())
                 out.add(new Move(from, new Position(r,c)));
         }
+    }
