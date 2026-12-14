@@ -158,3 +158,4 @@ public class MoveValidator {
         else if (p.getType() == PieceType.QUEEN) {
             slideMoves(b,from,p,result,BISHOP); slideMoves(b,from,p,result,ROOK);
         }
+        return result;
