@@ -12,3 +12,4 @@ public class GameEngine {
     private Color turn = Color.WHITE;
     private GameStatus status = GameStatus.ACTIVE;
     private boolean whiteKingMoved, blackKingMoved;
+    private boolean whiteQueenRookMoved, whiteKingRookMoved, blackQueenRookMoved, blackKingRookMoved;
