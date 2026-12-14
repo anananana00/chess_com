@@ -8,3 +8,4 @@ import java.util.List;
 /** Управляет состоянием партии; GUI обращается к игре только через этот класс. */
 public class GameEngine {
     private Board board = new Board();
+    private final MoveValidator validator = new MoveValidator();
