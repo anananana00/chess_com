@@ -59,3 +59,4 @@ public class MoveValidator {
     private void pawnMoves(Board b, Position from, Piece p, List<Move> out, Position ep) {
         int dir = p.getColor().pawnDirection();
         int next = from.row() + dir, col = from.col();
+        if (inside(next, col) && b.getPiece(new Position(next, col)) == null) {
