@@ -91,3 +91,5 @@ public class ChessBoardPanel extends JPanel {
         Position target = new Position(row, col);
         return availableMoves.stream().anyMatch(move -> move.to().equals(target));
     }
+
+    private void refresh() {
