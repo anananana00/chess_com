@@ -16,3 +16,4 @@ public class GameEngine {
     private Position enPassantTarget;
 
     public Board getBoard() { return board; }
+    public Color getTurn() { return turn; }
