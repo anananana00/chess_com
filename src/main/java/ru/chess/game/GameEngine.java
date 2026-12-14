@@ -34,3 +34,4 @@ public class GameEngine {
         Piece moving = board.getPiece(move.from());
         if (moving.getType() == PieceType.KING) {
             if (turn == Color.WHITE) whiteKingMoved = true; else blackKingMoved = true;
+        }
