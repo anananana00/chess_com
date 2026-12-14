@@ -99,3 +99,4 @@ public class MoveValidator {
             while (inside(r,c)) {
                 Position to = new Position(r,c);
                 Piece target = b.getPiece(to);
+                if (target == null) out.add(new Move(from,to));
