@@ -24,3 +24,4 @@ public class GameEngine {
         return validator.legalMoves(board, from, turn, whiteKingMoved, blackKingMoved,
                 whiteQueenRookMoved, whiteKingRookMoved, blackQueenRookMoved, blackKingRookMoved,
                 enPassantTarget);
+    }
