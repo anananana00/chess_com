@@ -46,3 +46,4 @@ public class Board {
                 if (p != null && p.getColor() == color && p.getType() == PieceType.KING)
                     return new Position(r, c);
             }
+        throw new IllegalStateException("На доске отсутствует король " + color);
