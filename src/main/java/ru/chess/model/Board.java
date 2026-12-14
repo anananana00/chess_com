@@ -37,3 +37,4 @@ public class Board {
             cells[0][c] = back[c];
             cells[7][c] = white[c];
         }
+    }
