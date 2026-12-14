@@ -14,3 +14,4 @@ public class Board {
 
     public Board copy() {
         Board copy = new Board(true);
+        for (int r = 0; r < 8; r++)
