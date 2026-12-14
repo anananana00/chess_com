@@ -17,3 +17,4 @@ public class ChessBoardPanel extends JPanel {
     private final GameEngine game;
     private final Runnable onStateChanged;
     private Position selected;
+    private List<Move> availableMoves = List.of();
