@@ -26,3 +26,4 @@ public abstract class Piece {
             case KNIGHT -> new Knight(color);
             case PAWN -> new Pawn(color);
         };
+    }
