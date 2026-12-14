@@ -165,3 +165,4 @@ public class MoveValidator {
         Piece moving = board.getPiece(move.from());
         Piece captured = board.getPiece(move.to());
         board.setPiece(move.from(), null);
+        // Взятие на проходе снимает пешку с соседней клетки, а не с клетки назначения.
