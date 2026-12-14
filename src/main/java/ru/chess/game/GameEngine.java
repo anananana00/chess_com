@@ -25,3 +25,5 @@ public class GameEngine {
                 whiteQueenRookMoved, whiteKingRookMoved, blackQueenRookMoved, blackKingRookMoved,
                 enPassantTarget);
     }
+
+    public boolean makeMove(Move move) {
