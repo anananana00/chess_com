@@ -34,3 +34,4 @@ public class Board {
                 new King(Color.WHITE), new Bishop(Color.WHITE),
                 new Knight(Color.WHITE), new Rook(Color.WHITE)};
         for (int c = 0; c < 8; c++) {
+            cells[0][c] = back[c];
