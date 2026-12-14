@@ -50,3 +50,4 @@ public class GameEngine {
     }
 
     private void markRookMoved(Position p, Color color) {
+        if (color == Color.WHITE && p.row()==7 && p.col()==0) whiteQueenRookMoved=true;
