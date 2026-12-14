@@ -6,3 +6,5 @@ public enum Color {
     public Color opposite() {
         return this == WHITE ? BLACK : WHITE;
     }
+
+    /** Направление движения пешки по строкам массива доски. */
