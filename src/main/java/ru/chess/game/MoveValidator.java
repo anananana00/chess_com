@@ -143,3 +143,4 @@ public class MoveValidator {
                 if (rr == square.row() && dc == 1) return true;
             } else {
                 List<Move> attacks = pseudoMovesForAttack(board, from, p);
+                if (attacks.stream().anyMatch(m -> m.to().equals(square))) return true;
