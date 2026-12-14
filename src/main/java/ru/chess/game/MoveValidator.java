@@ -179,3 +179,4 @@ public class MoveValidator {
         }
         if (move.promotion() != null) {
             moving = switch (move.promotion()) {
+                case QUEEN -> new Queen(moving.getColor());
