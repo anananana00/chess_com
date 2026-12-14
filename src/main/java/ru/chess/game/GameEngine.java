@@ -37,3 +37,4 @@ public class GameEngine {
         }
         if (moving.getType() == PieceType.ROOK) markRookMoved(move.from(), turn);
         if (move.to().equals(new Position(turn == Color.WHITE ? 0 : 7, 0))) markCapturedRook(turn.opposite(), false);
+        if (move.to().equals(new Position(turn == Color.WHITE ? 0 : 7, 7))) markCapturedRook(turn.opposite(), true);
