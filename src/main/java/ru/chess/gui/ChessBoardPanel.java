@@ -37,3 +37,5 @@ public class ChessBoardPanel extends JPanel {
         }
         refresh();
     }
+
+    private void handleClick(Position position) {
