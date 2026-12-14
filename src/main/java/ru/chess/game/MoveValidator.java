@@ -97,3 +97,4 @@ public class MoveValidator {
         for (int[] d : directions) {
             int r = from.row() + d[0], c = from.col() + d[1];
             while (inside(r,c)) {
+                Position to = new Position(r,c);
