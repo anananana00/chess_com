@@ -8,3 +8,5 @@ public class Board {
     public Board() { setupInitialPosition(); }
 
     private Board(boolean empty) { }
+
+    public Piece getPiece(Position p) { return cells[p.row()][p.col()]; }
