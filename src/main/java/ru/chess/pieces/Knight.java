@@ -4,3 +4,4 @@ import ru.chess.model.Color;
 import ru.chess.model.PieceType;
 
 public final class Knight extends Piece {
+    public Knight(Color color) { super(color, PieceType.KNIGHT); }
