@@ -11,3 +11,4 @@ public abstract class Piece {
     protected Piece(Color color, PieceType type) {
         this.color = color;
         this.type = type;
+    }
