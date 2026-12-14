@@ -21,3 +21,4 @@ public class Board {
     }
 
     public void setupInitialPosition() {
+        for (int c = 0; c < 8; c++) {
