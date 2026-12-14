@@ -71,3 +71,4 @@ public class MoveValidator {
             if (!inside(next, nc)) continue;
             Position to = new Position(next, nc);
             Piece target = b.getPiece(to);
+            if (target != null && target.getColor() != p.getColor()) addPawnMove(from, to, p, out);
