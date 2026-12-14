@@ -46,3 +46,4 @@ public class GameEngine {
         validator.applyBasic(board, move, oldEp);
         turn = turn.opposite();
         updateStatus();
+        return true;
