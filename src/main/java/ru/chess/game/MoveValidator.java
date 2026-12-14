@@ -22,3 +22,4 @@ public class MoveValidator {
                                  boolean blackQueenRookMoved, boolean blackKingRookMoved,
                                  Position enPassantTarget) {
         Piece piece = board.getPiece(from);
+        if (piece == null || piece.getColor() != turn) return List.of();
