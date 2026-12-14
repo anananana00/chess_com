@@ -28,3 +28,4 @@ class GameEngineTest {
 
     @Test
     void rejectsMoveOfOpponentsPiece() {
+        GameEngine game = new GameEngine();
