@@ -32,3 +32,4 @@ public class GameEngine {
         if (!getLegalMoves(move.from()).contains(move)) return false;
 
         Piece moving = board.getPiece(move.from());
+        if (moving.getType() == PieceType.KING) {
