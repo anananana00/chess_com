@@ -160,3 +160,5 @@ public class MoveValidator {
         }
         return result;
     }
+
+    public void applyBasic(Board board, Move move, Position enPassantTarget) {
