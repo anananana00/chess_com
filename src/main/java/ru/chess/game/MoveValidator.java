@@ -177,3 +177,4 @@ public class MoveValidator {
             board.setPiece(new Position(move.from().row(),rookFrom),null);
             board.setPiece(new Position(move.from().row(),rookTo),rook);
         }
+        if (move.promotion() != null) {
