@@ -19,3 +19,4 @@ public class MoveValidator {
     public List<Move> legalMoves(Board board, Position from, Color turn,
                                  boolean whiteKingMoved, boolean blackKingMoved,
                                  boolean whiteQueenRookMoved, boolean whiteKingRookMoved,
+                                 boolean blackQueenRookMoved, boolean blackKingRookMoved,
