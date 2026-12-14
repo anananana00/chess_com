@@ -54,3 +54,4 @@ public class GameEngine {
         if (color == Color.WHITE && p.row()==7 && p.col()==7) whiteKingRookMoved=true;
         if (color == Color.BLACK && p.row()==0 && p.col()==0) blackQueenRookMoved=true;
         if (color == Color.BLACK && p.row()==0 && p.col()==7) blackKingRookMoved=true;
+    }
