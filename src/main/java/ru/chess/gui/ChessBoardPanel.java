@@ -65,3 +65,4 @@ public class ChessBoardPanel extends JPanel {
                 availableMoves = List.of();
             }
         }
+        refresh();
