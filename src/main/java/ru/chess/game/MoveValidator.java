@@ -31,3 +31,4 @@ public class MoveValidator {
         }
 
         List<Move> legal = new ArrayList<>();
+        for (Move move : candidates) {
