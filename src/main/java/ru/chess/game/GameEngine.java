@@ -62,3 +62,4 @@ public class GameEngine {
     }
 
     private void updateStatus() {
+        boolean check = validator.isInCheck(board, turn);
