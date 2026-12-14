@@ -153,3 +153,4 @@ public class MoveValidator {
         List<Move> result = new ArrayList<>();
         if (p.getType() == PieceType.KING) leapMoves(b,from,p,result,KING);
         else if (p.getType() == PieceType.KNIGHT) leapMoves(b,from,p,result,KNIGHT);
+        else if (p.getType() == PieceType.BISHOP) slideMoves(b,from,p,result,BISHOP);
