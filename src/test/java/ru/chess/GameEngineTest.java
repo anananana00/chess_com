@@ -10,3 +10,4 @@ class GameEngineTest {
     @Test
     void startsWithWhiteToMoveAndThirtyTwoPieces() {
         GameEngine game = new GameEngine();
+        assertEquals(Color.WHITE, game.getTurn());
