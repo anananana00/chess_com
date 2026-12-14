@@ -77,3 +77,4 @@ public class MoveValidator {
     }
 
     private void addPawnMove(Position from, Position to, Piece p, List<Move> out) {
+        if (to.row() == 0 || to.row() == 7) {
