@@ -19,3 +19,4 @@ public abstract class Piece {
 
     public Piece copy() {
         return switch (type) {
+            case KING -> new King(color);
