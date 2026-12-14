@@ -66,3 +66,4 @@ public class MoveValidator {
             if (from.row() == start && b.getPiece(new Position(twice, col)) == null)
                 out.add(new Move(from, new Position(twice, col)));
         }
+        for (int dc : new int[]{-1, 1}) {
