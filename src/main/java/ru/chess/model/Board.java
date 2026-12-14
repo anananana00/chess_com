@@ -19,3 +19,5 @@ public class Board {
                 copy.cells[r][c] = cells[r][c] == null ? null : cells[r][c].copy();
         return copy;
     }
+
+    public void setupInitialPosition() {
