@@ -142,3 +142,4 @@ public class MoveValidator {
                 int rr = r + p.getColor().pawnDirection(), dc = Math.abs(c-square.col());
                 if (rr == square.row() && dc == 1) return true;
             } else {
+                List<Move> attacks = pseudoMovesForAttack(board, from, p);
