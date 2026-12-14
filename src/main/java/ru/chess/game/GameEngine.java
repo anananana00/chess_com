@@ -73,3 +73,5 @@ public class GameEngine {
             else status = GameStatus.DRAW;
         } else status = check ? GameStatus.CHECK : GameStatus.ACTIVE;
     }
+
+    public void newGame() {
