@@ -46,3 +46,4 @@ public class ChessWindow extends JFrame {
             case CHECK -> (game.getTurn() == Color.WHITE ? "Белые" : "Чёрные") + " — шах!";
             case WHITE_WON -> "Мат! Победили белые.";
             case BLACK_WON -> "Мат! Победили чёрные.";
+            case DRAW -> "Пат! Ничья.";
