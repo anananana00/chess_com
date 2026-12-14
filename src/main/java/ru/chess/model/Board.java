@@ -48,3 +48,4 @@ public class Board {
             }
         throw new IllegalStateException("На доске отсутствует король " + color);
     }
+}
