@@ -95,3 +95,4 @@ public class ChessBoardPanel extends JPanel {
     private void refresh() {
         Board board = game.getBoard();
         for (int r=0;r<8;r++) for (int c=0;c<8;c++) {
+            JButton button = squares[r][c];
