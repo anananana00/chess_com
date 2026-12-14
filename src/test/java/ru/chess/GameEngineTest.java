@@ -13,3 +13,4 @@ class GameEngineTest {
         assertEquals(Color.WHITE, game.getTurn());
         int count = 0;
         for (int r=0;r<8;r++) for (int c=0;c<8;c++)
+            if (game.getBoard().getPiece(new Position(r,c)) != null) count++;
