@@ -36,3 +36,4 @@ public class MoveValidator {
             applyBasic(simulated, move, enPassantTarget);
             if (!isInCheck(simulated, turn)) legal.add(move);
         }
+        return legal;
