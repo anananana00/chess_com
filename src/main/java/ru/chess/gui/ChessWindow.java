@@ -22,3 +22,5 @@ public class ChessWindow extends JFrame {
         statusLabel.setBorder(BorderFactory.createEmptyBorder(12,8,4,8));
         add(statusLabel, BorderLayout.NORTH);
         add(boardPanel, BorderLayout.CENTER);
+
+        JButton newGame = new JButton("Новая игра");
