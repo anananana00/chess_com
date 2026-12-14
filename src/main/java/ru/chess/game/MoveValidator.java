@@ -113,3 +113,4 @@ public class MoveValidator {
                              boolean wkm, boolean bkm, boolean wqr, boolean wkr, boolean bqr, boolean bkr) {
         boolean white = king.getColor() == Color.WHITE;
         int row = white ? 7 : 0;
+        if (from.row() != row || from.col() != 4 || (white ? wkm : bkm) || isInCheck(b, king.getColor())) return;
