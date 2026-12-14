@@ -40,3 +40,4 @@ public class MoveValidator {
     }
 
     public List<Move> pseudoMoves(Board board, Position from, Piece piece, Position enPassantTarget) {
+        List<Move> moves = new ArrayList<>();
