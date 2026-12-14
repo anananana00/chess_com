@@ -25,3 +25,4 @@ public class MoveValidator {
         if (piece == null || piece.getColor() != turn) return List.of();
 
         List<Move> candidates = pseudoMoves(board, from, piece, enPassantTarget);
+        if (piece.getType() == PieceType.KING) {
