@@ -104,3 +104,4 @@ public class MoveValidator {
                     if (target.getColor() != p.getColor()) out.add(new Move(from,to));
                     break;
                 }
+                r += d[0]; c += d[1];
