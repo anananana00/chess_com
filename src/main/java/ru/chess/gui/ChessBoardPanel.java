@@ -80,3 +80,4 @@ public class ChessBoardPanel extends JPanel {
             case 3 -> PieceType.KNIGHT;
             default -> null;
         };
+    }
