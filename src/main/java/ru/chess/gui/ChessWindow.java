@@ -19,3 +19,4 @@ public class ChessWindow extends JFrame {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout(8,8));
         statusLabel.setFont(new Font("SansSerif", Font.BOLD, 18));
+        statusLabel.setBorder(BorderFactory.createEmptyBorder(12,8,4,8));
