@@ -45,3 +45,4 @@ public class ChessBoardPanel extends JPanel {
                 selected = position;
                 availableMoves = game.getLegalMoves(position);
             }
+        } else {
