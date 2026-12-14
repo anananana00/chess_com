@@ -38,3 +38,4 @@ public class ChessWindow extends JFrame {
         setSize(680, 760);
         setLocationRelativeTo(null);
         refreshStatus();
+    }
