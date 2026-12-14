@@ -81,3 +81,4 @@ public class GameEngine {
         whiteKingMoved=blackKingMoved=whiteQueenRookMoved=whiteKingRookMoved=false;
         blackQueenRookMoved=blackKingRookMoved=false;
         enPassantTarget=null;
+    }
