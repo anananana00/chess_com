@@ -120,3 +120,4 @@ public class MoveValidator {
                 && b.getPiece(new Position(row,7)).getColor() == king.getColor()
                 && b.getPiece(new Position(row,5)) == null && b.getPiece(new Position(row,6)) == null
                 && !isSquareAttacked(b,new Position(row,5),enemy) && !isSquareAttacked(b,new Position(row,6),enemy))
+            out.add(new Move(from,new Position(row,6)));
