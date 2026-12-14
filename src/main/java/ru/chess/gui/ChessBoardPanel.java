@@ -72,3 +72,4 @@ public class ChessBoardPanel extends JPanel {
         String[] options = {"Ферзь", "Ладья", "Слон", "Конь"};
         int answer = JOptionPane.showOptionDialog(this, "Выберите фигуру для превращения:",
                 "Превращение пешки", JOptionPane.DEFAULT_OPTION, JOptionPane.QUESTION_MESSAGE,
+                null, options, options[0]);
