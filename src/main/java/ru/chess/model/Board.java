@@ -13,3 +13,4 @@ public class Board {
     public void setPiece(Position p, Piece piece) { cells[p.row()][p.col()] = piece; }
 
     public Board copy() {
+        Board copy = new Board(true);
