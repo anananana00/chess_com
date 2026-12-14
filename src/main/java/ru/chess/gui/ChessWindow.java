@@ -50,3 +50,4 @@ public class ChessWindow extends JFrame {
         };
         statusLabel.setText(text);
     }
+}
