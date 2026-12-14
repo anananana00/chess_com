@@ -75,3 +75,5 @@ public class MoveValidator {
             else if (ep != null && ep.equals(to)) out.add(new Move(from, to));
         }
     }
+
+    private void addPawnMove(Position from, Position to, Piece p, List<Move> out) {
