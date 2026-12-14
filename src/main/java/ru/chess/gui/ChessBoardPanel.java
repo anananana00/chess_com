@@ -83,3 +83,4 @@ public class ChessBoardPanel extends JPanel {
     }
 
     public void clearSelection() {
+        selected = null;
