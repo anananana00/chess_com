@@ -7,3 +7,5 @@ import javax.swing.SwingUtilities;
 /** Точка входа: здесь только запуск графического приложения. */
 public final class Main {
     private Main() { }
+
+    public static void main(String[] args) {
