@@ -6,3 +6,4 @@ import ru.chess.pieces.Piece;
 import java.util.List;
 
 /** Управляет состоянием партии; GUI обращается к игре только через этот класс. */
+public class GameEngine {
