@@ -38,3 +38,5 @@ public class Board {
             cells[7][c] = white[c];
         }
     }
+
+    public Position findKing(Color color) {
