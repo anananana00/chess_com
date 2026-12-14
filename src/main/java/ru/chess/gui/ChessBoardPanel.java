@@ -18,3 +18,4 @@ public class ChessBoardPanel extends JPanel {
     private final Runnable onStateChanged;
     private Position selected;
     private List<Move> availableMoves = List.of();
+    private final JButton[][] squares = new JButton[8][8];
