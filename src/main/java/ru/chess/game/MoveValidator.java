@@ -171,3 +171,4 @@ public class MoveValidator {
             board.setPiece(new Position(move.to().row() - moving.getColor().pawnDirection(), move.to().col()), null);
         }
         if (moving.getType() == PieceType.KING && Math.abs(move.to().col()-move.from().col()) == 2) {
+            int rookFrom = move.to().col() == 6 ? 7 : 0;
