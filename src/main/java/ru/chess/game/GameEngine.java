@@ -40,3 +40,4 @@ public class GameEngine {
         if (move.to().equals(new Position(turn == Color.WHITE ? 0 : 7, 7))) markCapturedRook(turn.opposite(), true);
 
         Position oldEp = enPassantTarget;
+        enPassantTarget = null;
