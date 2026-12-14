@@ -9,3 +9,4 @@ public final class King extends Piece {
     @Override
     public String getSymbol() {
         return getColor() == Color.WHITE ? "♔" : "♚";
+    }
