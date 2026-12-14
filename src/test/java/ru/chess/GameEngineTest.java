@@ -29,3 +29,4 @@ class GameEngineTest {
     @Test
     void rejectsMoveOfOpponentsPiece() {
         GameEngine game = new GameEngine();
+        assertFalse(game.makeMove(new Move(new Position(1,4), new Position(3,4))));
