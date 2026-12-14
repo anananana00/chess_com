@@ -6,3 +6,4 @@ import ru.chess.pieces.Piece;
 
 import javax.swing.*;
 import java.awt.Color;
+import java.awt.Font;
