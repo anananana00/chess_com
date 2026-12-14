@@ -163,3 +163,4 @@ public class MoveValidator {
 
     public void applyBasic(Board board, Move move, Position enPassantTarget) {
         Piece moving = board.getPiece(move.from());
+        Piece captured = board.getPiece(move.to());
