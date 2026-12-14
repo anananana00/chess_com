@@ -48,3 +48,4 @@ public class ChessWindow extends JFrame {
             case BLACK_WON -> "Мат! Победили чёрные.";
             case DRAW -> "Пат! Ничья.";
         };
+        statusLabel.setText(text);
